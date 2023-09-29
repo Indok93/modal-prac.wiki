@@ -1,3 +1,3 @@
 Welcome to the modal-prac wiki!
 
-`I want to practice making modals using DOM manipulation`
+* `This repository is showing the making of modals used with DOM manipulation`
